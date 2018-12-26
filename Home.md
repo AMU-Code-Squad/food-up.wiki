@@ -15,3 +15,4 @@ A simple insta-like feed front end that can show dynamic content. Requires knowl
 Assigned: NA
 
 Contact [HHZ](github.com/husainhz7) for getting assigned!
+or add your username in the [job sheet](https://docs.google.com/spreadsheets/d/1SWJWDgaK7_nxyeBbK0aM7Ppx6vYgS8cZYmPqBVavAZQ/edit?usp=sharing)
