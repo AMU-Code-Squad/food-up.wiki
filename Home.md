@@ -11,7 +11,7 @@ Implement a simple User authentication for registering and login. Can use passpo
 Assigned: NA
 
 ### :white_medium_square: Front End
-A simple insta-like feed front end that can show dynamic content. Requires knowledge of templating engines like ejs, or vue.js
+A simple insta-like feed front end that can show dynamic content. Requires knowledge of templating engines like ejs, or vue.js.
 Assigned: NA
 
 Contact [HHZ](github.com/husainhz7) for getting assigned!
