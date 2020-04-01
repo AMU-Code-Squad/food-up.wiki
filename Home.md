@@ -2,8 +2,8 @@ Welcome to the food-up wiki!
 
 Here the current tasks will be listed that are required to be done on the app. Currently, we are working on building the minimum bare-bones prototype, trying to get the fundamentals down.
 
-###  :white_medium_square: Image upload to Firebase storage
-Implement a simple file upload on a separate page. The file should be uploaded to Firebase storage and the link should be in the users' images field.
+###  :white_medium_square: Image upload to Mongo storage
+Implement a simple file upload on a separate page. The file should be uploaded to Mongo storage and the link should be in the users' images field.
 Assigned: NA
 
 ### :white_medium_square: User Authentication
